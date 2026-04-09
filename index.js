@@ -21,7 +21,7 @@ const AES_KEY_LIST = [
     },
     {
         name: "Apple Store Bac Lieu",
-        key: process.env.KEY_2
+        key: "5b578b933f1e166fe321d2760552f1a81cb33f35979f94309d923009e9f90578"
     },
     {
         name: "MERCHANT_C",

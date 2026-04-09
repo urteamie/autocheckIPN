@@ -24,8 +24,8 @@ const AES_KEY_LIST = [
         key: "5b578b933f1e166fe321d2760552f1a81cb33f35979f94309d923009e9f90578"
     },
     {
-        name: "MERCHANT_C",
-        key: process.env.KEY_3
+        name: "Apple Store Hà Nội",
+        key: "c30e2793d2e3f8e22be9f77cb84d4c0753159767f3d63f52944f69f2bdcedf8b"
     },
     {
         name: "MERCHANT_D",

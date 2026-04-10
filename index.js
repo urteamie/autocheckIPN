@@ -28,12 +28,12 @@ const AES_KEY_LIST = [
         key: "c30e2793d2e3f8e22be9f77cb84d4c0753159767f3d63f52944f69f2bdcedf8b"
     },
     {
-        name: "MERCHANT_D",
-        key: process.env.KEY_4
+        name: ".Shop Dunk SG",
+        key: "616c1b1a28401f20692f27c34f1eb2609d6993c90a440e37744202e6bfaefce4"
     },
     {
-        name: "MERCHANT_E",
-        key: process.env.KEY_5
+        name: "Fast Food KDC Kim Sơn",
+        key: "049c05ad3f58adaa6def59cf7976656c00a7c5c4a63ba246432bcb3380cc9911"
     }
 ].filter(item => item.key); // loại key null
 
